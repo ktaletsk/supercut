@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# stray test artifacts in case the skill is run from inside the repo
+audio.wav
+transcript.*
+video.mp4
+input.mp4
+input.mov
